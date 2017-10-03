@@ -5,7 +5,7 @@
 (MCMC objective is to generate samples from the posterior CDF in order to estimate it)
 
 3. Of the several methods I could use, which will be the most effective and efficient? 
-Some options to check include the Metropolis-Hastings algorithm, Gibbs sampling, Slice sampling, Hamiltonian Monte Carlo and Exact Sampling
+Some options to check include the Metropolis-Hastings algorithm, Gibbs sampling, Slice sampling, Hamiltonian Monte Carlo and Exact Sampling, Adaptive Metopolis, Hit-and-Run.
 
 4. What if anything can I say about this method in terms of how quickly it converges to a 'true' sample from the posterior CDF?
 
