@@ -4,7 +4,7 @@ We generate a candidate/proposed value
 
 Gibbs Sampling
 
-Arguably the most common, there are still some instances where it will be inefficient, if it takes a long time to explore high-density regions, it may not get everywhere it needs to go (this has to do with the "mixing" of the chains, but I need to understand that in more detail)
+Arguably the most common, there are still some instances where it will be inefficient, if it takes a long time to explore high-density regions, it may not get everywhere it needs to go (this has to do with the "mixing" of the chains, but I need to understand that in more detail) Technically a special case of M-H, where you can only sample from a conditional distribution? Not 100% sure I follow that.
 
 Hamiltonian Metropolis MC algorithm
 
