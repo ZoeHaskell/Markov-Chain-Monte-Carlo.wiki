@@ -1,7 +1,9 @@
 Metropolis-Hastings Algorithm
 
+We generate a candidate/proposed value
 
 Gibbs Sampling
+
 Arguably the most common, there are still some instances where it will be inefficient, if it takes a long time to explore high-density regions, it may not get everywhere it needs to go (this has to do with the "mixing" of the chains, but I need to understand that in more detail)
 
 Hamiltonian Metropolis MC algorithm
