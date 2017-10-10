@@ -12,3 +12,5 @@ It's necessary to be able to compute the value of a function f(x) proportional t
 Then we compute the acceptance probability, which tells us whether or not our candidate/proposed state move is accepted. 
 
 (some of this is Metropolis-Hastings, I may need to go back and untangle what parts of this are generally MCMC and which are specific to the M-H algorithm)
+
+Mixing time of a MC, the time it takes to converge to the stationary distribution
